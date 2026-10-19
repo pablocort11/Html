@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 2 Formulario</title>
+</head>
+<body>
+    <h1>Mis modulos</h1>
+    <form action="">
+        <fieldset>
+            <legend>
+                Datos personales
+            </legend>
+
+            
+            <b>Provincia: </b> <br> 
+            <select name="provincia">
+                <option>- - - </option>
+                <option selected>Almeria</option>
+                <option>Sevilla</option>
+                <option>Cadiz</option>
+                <option>Malaga</option>
+                <option>Jaen</option>
+                <option>Huelva</option>
+                <option>Cordoba</option>
+                <option>Granada</option>
+            </select>
+            <br>
+            <br>
+            <b>Fecha de nacimiento:</b>
+            <br>
+            <input type="number" min="0" max="31" value="6">
+
+            de 
+
+            <select name="Fecha_de_nacimiento">
+                <option>Enero</option>
+                <option selected>Febrero</option>
+                <option>Marzo</option>
+                <option>Abril</option>
+                <option>Mayo</option>
+                <option>Junio</option>
+                <option>Julio</option>
+                <option>Agosto</option>
+                <option>Septiembre</option>
+                <option>Octubre</option>
+                <option>Noviembre</option>
+                <option>Diciembre</option>
+            </select>
+
+            de 
+
+            <input type="number" name="año" min="1900" max="2026">
+
+            <br><br>
+            <b>Modulos:</b><br>
+            <select name="Modulos" size="5">
+                <option>Base de datos</option>
+                <option>Programacion</option>
+                <option>Sostenibilidad</option>
+                <option>Sistemas informaticos</option>
+                <option>Lenguaje de marcas</option>
+                <option>Entornos de desarrollo</option>
+            </select>
+
+        </fieldset>
+    </form>
+</body>
+</html>
