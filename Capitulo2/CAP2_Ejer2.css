@@ -1,0 +1,79 @@
+#titulo {
+    color: teal;
+}
+
+#subtitulo {
+    color: blue;
+}
+
+strong {
+    color: red;
+}
+
+.destacado {
+    color: orange;
+}
+
+a {
+    color: red;
+}
+
+a em {
+    color: blue;
+}
+
+.especial {
+    color: purple;
+}
+
+caption {
+    color: blue;
+}
+
+th {
+    color: red;
+}
+
+th.especial {
+    color: orange;
+}
+
+td {
+    color: olive;
+}
+
+td em {
+    color: green;
+}
+
+td strong {
+    color: orange;
+}
+
+tfoot th {
+    color: red;
+}
+
+#adicional {
+    color: olive;
+}
+
+#adicional #especial {
+    color: fuchsia;
+}
+
+#adicional a {
+    color: green;
+}
+table{
+    border-collapse: collapse;
+    border: 1px solid black;
+}
+th, td{
+    border: 1px solid black;
+
+}
+body {
+    border: 2px solid black;
+    padding: 3px;
+}
