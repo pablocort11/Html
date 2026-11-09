@@ -30,3 +30,36 @@ img { border: none; }
 
 #pie .enlaces   { float: left; }
 #pie .copyright { float: right; }
+
+#cabecera {
+    padding: 1em;
+}
+
+#menu {
+    padding: 0.5em;
+    margin-bottom: 0.5em;
+}
+
+#noticias, #publicidad, #principal, #secundario {
+    padding: 0.5em;
+}
+
+#pie {
+    padding: 0.5em 0;
+}
+
+.articulo {
+    margin-bottom: 1em;
+}
+
+#contenido #principal .articulo img {
+    margin: 0.5em;
+}
+
+#publicidad {
+    margin-top: 1em;
+}
+
+#pie {
+    margin-top: 1em;
+}
