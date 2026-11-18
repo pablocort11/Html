@@ -1,0 +1,20 @@
+*{
+    color: white;
+}
+.p,.l{
+    color: black;
+}
+.p{
+    font-size: 40px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.l{
+    font-size: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.n1{
+    background-color: red;
+    width: 50%;
+    height: 250px;
+    padding: 10px;
+}

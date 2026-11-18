@@ -1,0 +1,57 @@
+.n1{
+    display: block;
+    background-color: green;
+    color: white;
+    height: 4em;
+    text-align: center;
+    align-content: center;
+    font-size: 30px;
+    margin: 5px;
+}
+#p2{
+    border-style: solid;
+    border-color: black;
+    padding: 5px;
+}
+.n2{
+    display: block;
+    background-color: red;
+    color: white;
+    height: 4em;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    align-content: center;
+    font-size: 30px;
+}
+.n3{
+    display: block;
+    background-color: orange;
+    color: white;
+    float: left;
+    width: 50%;
+    text-align: center;
+    align-content: center;
+    font-size: 30px;
+    height: 4em;
+}
+.n4{
+    display: block;
+    background-color:pink;
+    color: white;
+    width: 50%;
+    text-align: center;
+    align-content: center;
+    font-size: 30px;
+    height: 4em;
+}
+.n5{
+    margin: 5px;
+    display: block;
+    background-color:brown;
+    color: white;
+    height: 4em;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+    align-content: center;
+    font-size: 30px;
+}
