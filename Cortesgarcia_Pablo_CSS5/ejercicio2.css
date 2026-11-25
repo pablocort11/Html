@@ -1,20 +1,86 @@
-*{
+
+* {
     color: white;
+    box-sizing: border-box;
 }
-.p,.l{
+
+.p, .l {
     color: black;
 }
-.p{
+
+.p {
     font-size: 40px;
-    font-family: 'Times New Roman', Times, serif;
+    font-family: Arial;
+    margin-bottom: 8px;
 }
-.l{
+
+.l {
     font-size: 30px;
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-family: Arial;
+    margin-top: 20px;
+    margin-bottom: 8px;
 }
-.n1{
+
+
+.principal {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.n1 {
     background-color: red;
-    width: 50%;
-    height: 250px;
-    padding: 10px;
+    height: 295px;
+    padding: 15px;
+}
+
+.n2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 140px 140px;
+    gap: 14px;
+}
+
+#c1 {
+    background-color: green;
+    padding: 15px;
+}
+
+#c2 {
+    background-color: yellow;
+    color: black;
+    padding: 15px;
+}
+
+#c3 {
+    background-color: blue;
+    padding: 15px;
+}
+
+#c4 {
+    background-color: purple;
+    padding: 15px;
+}
+
+.noticias {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 14px;
+}
+
+.x1, .x2, .x3 {
+    height: 140px;
+    padding: 15px;
+}
+
+.x1 {
+    background-color: red;
+}
+
+.x2 {
+    background-color: green;
+}
+
+.x3 {
+    background-color: blue;
 }
