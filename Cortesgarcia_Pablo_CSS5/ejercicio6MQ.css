@@ -1,0 +1,49 @@
+* {
+  box-sizing: border-box;
+}
+
+div {
+  float: left;
+  width: 100%;
+  border: 3px solid white;
+}
+
+.naranja {
+  background-color: #ffa236;
+  height: 50px;
+}
+
+.verde {
+  background-color: #d9ec00;
+  height: 200px;
+}
+
+.azul {
+  background-color: #4a88d0;
+  height: 120px;
+}
+
+.gris {
+  background-color: #e3e3e3;
+  height: 60px;
+}
+
+@media (min-width: 768px) {
+  .gris {
+    width: 50%;
+  }
+}
+
+@media (min-width: 1024px) {
+  .naranja {
+    width: 50%;
+  }
+
+  .azul {
+    width: 33.33%;
+  }
+
+  .gris {
+    width: 25%;
+  }
+}
