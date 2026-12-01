@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Examen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="#">Primer</a>
+        <a href="#">Segundo</a>
+        <a href="#">Tercero</a>
+        <a href="#">Ultimo</a>
+    </header>
+    <div id="d1">
+        <div id="dd1">
+            <img src="proyecto1.png" alt="Degustacion">
+            <span>Edicion 2026</span>
+            <dl>
+                <dt>Chef 1</dt>
+                <dd>Invitado especial</dd>
+                <dt>Chef 2</dt>
+                <dd>Especialista en cocina</dd>
+            </dl>
+            <iframe src="mapa_pabellon.html"></iframe>
+        </div>
+        <div id="dd2">
+            <p>Primer parrafo</p>
+            <p>Segundo parrafo</p>
+            <p>Tercer parrafo</p>
+
+            <ol>
+                <li>Primer apartado
+                    <ul>
+                        <li>Primer subapartado</li>
+                        <li>Segundo subapartado</li>
+                    </ul>
+                </li>
+                <li>Segundo apartado</li>
+                <li>Tercer apartado</li>
+            </ol>
+            <table>
+                <caption>Titulo superior</caption>
+                <thead>
+                    <tr>
+                        <th>Hora</th>
+                        <th>Precio</th>
+                        <th>Actividad</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>10:00</td>
+                        <td colspan="2">Cata de vinos</td>
+                    </tr>
+                    <tr>
+                        <td rowspan="2">12:00</td>
+                        <td>Cata de quesos</td>
+                        <td>15€</td>
+                    </tr>
+                    <tr>
+                        <td>16:00</td>
+                        <td>Degustacion final</td>
+                        <td><a href="#">Reservar</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <form action="porcesar_pago.html" method="post">
+        <label>Nombre:</label>
+        <input type="text" required placeholder="Nombre"><br>
+        <label>Correo:</label>
+        <input type="email" required placeholder="Correo"><br>
+        <label>Alergias</label>
+        <textarea id="textarea"></textarea>
+
+        <button type="submit">Enviar</button>
+    </form>
+
+
+    <a href="#tickets" id="tickt">&#127915;</a>
+</body>
+</html>
