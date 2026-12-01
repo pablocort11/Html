@@ -1,0 +1,15 @@
+a {
+    color:#cc0000;
+}
+
+a:visited{
+   color: #CCC 
+}
+
+a:hover{
+    background-color: #cc0000;
+    color: #fff;
+}
+
+
+
